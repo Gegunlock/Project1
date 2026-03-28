@@ -1,5 +1,7 @@
 import numpy as np
 
+# Hard coded examples for presentation
+
 def diffraction_mask(X, Y, dx):
     mid_x = np.max(X) / 2
 
